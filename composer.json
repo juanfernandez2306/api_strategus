@@ -33,7 +33,7 @@
         "psr/simple-cache": "3.0",
         "rakit/validation": "^1.4",
         "ramsey/uuid": "^4.9",
-        "slim/psr7": "^1.5",
+        "slim/psr7": "^1.8",
         "slim/slim": "^4.10",
         "symfony/cache": "^7.0",
         "twig/twig": "^3.28",
